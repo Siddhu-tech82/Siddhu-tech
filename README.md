@@ -4,14 +4,13 @@
 - Java
 - Spring Boot
 - MySQL
-- React
-- HTML
-- CSS
+- React.js
+- HTML5
+- CSS3
 - JavaScript
 - Angular
 - Gen AI
 ## 📚 Currently Learning
-- System Design
 - Microservices
 - ## 📫 Contact
 -[LinkedIn](https://www.linkedin.com/in/siddhujampala83)
