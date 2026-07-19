@@ -1,7 +1,7 @@
 # Hi, I'm Siddhu 👋
 ## 👨‍💻 Java Full Stack Developer
 ### 🚀 About Me
-I'm a Java Full Stack Developer passionate about building scalable web applications using Java, Spring Boot, React.js, and MySQL. Currently learning Spring Boot Microservices and Generative AI.
+I'm a passionate Java Full Stack Developer with experience in building scalable web applications using Java, Spring Boot, React.js, and MySQL. I'm currently expanding my skills in Spring Boot Microservices and Generative AI.
 ## 💻 Skills
 - Java
 - Spring Boot
