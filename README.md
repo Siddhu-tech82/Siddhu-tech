@@ -14,7 +14,11 @@ I'm a passionate Java Full Stack Developer with experience in building scalable 
 - Angular
 - Git
 - GitHub
+- ## 🚀 Featured Projects
+- 🏦 ATM Management System (Java) 
+- 📚 Library Management System *(Coming Soon)*
 ## 📚 Currently Learning
+- Java Design Patterns (Singleton, Factory, Builder, Strategy, etc.)
 - Spring Boot Microservices
 - Generative AI
 ## 📫 Connect with Me
