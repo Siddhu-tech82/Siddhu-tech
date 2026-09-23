@@ -12,6 +12,7 @@ I'm a passionate Java Full Stack Developer with experience in building scalable 
 - CSS3
 - JavaScript
 - Angular
+- TypeScript
 - Git
 - GitHub
 - ## 🚀 Featured Projects
